@@ -1,0 +1,13 @@
+:root {
+  --bg-page: #fafcfb;
+  --bg-surface: #ffffff;
+  --text-primary: #122f33;
+  --text-muted: #506567;
+  --border-subtle: #dce7e3;
+  --accent-primary: #09685d;
+  --accent-primary-hover: #075449;
+  --accent-on-primary: #ffffff;
+  --accent-tint: #e7f3ed;
+  --status-safe: #258466;
+  --font-sans: "Golos Text", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
